@@ -1,5 +1,7 @@
 # STRATYON Frontend
 
+> **Stratyon v1 · Web app.** Talks to [geoint-backend](https://github.com/omeraydmr/geoint-backend). The v2 rewrite lives in [stratyonv2-frontend](https://github.com/omeraydmr/stratyonv2-frontend) and [stratyonv2-backend](https://github.com/omeraydmr/stratyonv2-backend).
+
 **Version:** 1.0.0
 **Framework:** Next.js 15, React 19, TypeScript
 **Market:** Turkiye
